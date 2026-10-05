@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerX — AI Career Explorer</title>
+
+    <meta name="description" content="Discover careers that match your interests, strengths and personality.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-grid"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            <span>Career<span class="gradient-text">X</span></span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#explorer">Explorer</a>
+            <a href="#about">About</a>
+        </div>
+
+        <button class="nav-button" onclick="startExplorer()">
+            Start Exploring →
+        </button>
+    </nav>
+
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="badge">
+                    <span class="pulse"></span>
+                    AI-Powered Career Discovery
+                </div>
+
+                <h1>
+                    Your future
+                    <span class="gradient-text">starts here.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Answer a few questions about yourself and discover
+                    careers that match your interests, personality and
+                    strengths.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="primary-button" onclick="startExplorer()">
+                        Discover My Career
+                        <span>→</span>
+                    </button>
+
+                    <button class="secondary-button" onclick="scrollToAbout()">
+                        How it works
+                    </button>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat">
+                        <strong>10+</strong>
+                        <span>Career Paths</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>5</strong>
+                        <span>Quick Questions</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>100%</strong>
+                        <span>Personalized</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO VISUAL -->
+
+            <div class="hero-visual">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="career-card main-card">
+
+                    <div class="card-top">
+                        <span class="small-label">
+                            YOUR CAREER SIGNAL
+                        </span>
+
+                        <span class="live-dot">
+                            ● LIVE
+                        </span>
+                    </div>
+
+                    <div class="signal-circle">
+
+                        <div class="signal-inner">
+                            <span>87%</span>
+                            <small>Match</small>
+                        </div>
+
+                    </div>
+
+                    <h3>Creative Technology</h3>
+
+                    <p>
+                        Where imagination meets technology.
+                    </p>
+
+                    <div class="mini-tags">
+                        <span>Design</span>
+                        <span>Technology</span>
+                        <span>Innovation</span>
+                    </div>
+
+                </div>
+
+                <div class="floating-card card-left">
+                    <span>🎨</span>
+                    <div>
+                        <strong>Creativity</strong>
+                        <small>Strong</small>
+                    </div>
+                </div>
+
+                <div class="floating-card card-right">
+                    <span>💻</span>
+                    <div>
+                        <strong>Technology</strong>
+                        <small>Strong</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPLORER -->
+
+        <section class="explorer-section" id="explorer">
+
+            <div class="section-heading">
+
+                <span class="section-number">01 / EXPLORE</span>
+
+                <h2>
+                    Let's discover
+                    <span class="gradient-text">your path.</span>
+                </h2>
+
+                <p>
+                    There are no right or wrong answers.
+                    Just be yourself.
+                </p>
+
+            </div>
+
+
+            <!-- PROGRESS -->
+
+            <div class="progress-container">
+
+                <div class="progress-info">
+                    <span id="questionCounter">
+                        Question 1 of 5
+                    </span>
+
+                    <span id="progressPercentage">
+                        20%
+                    </span>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+            </div>
+
+
+            <!-- QUIZ -->
+
+            <div class="quiz-container" id="quizContainer">
+
+                <!-- Question inserted using JS -->
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULT -->
+
+        <section class="result-section" id="resultSection">
+
+            <div class="result-header">
+
+                <span class="section-number">
+                    02 / YOUR RESULTS
+                </span>
+
+                <h2>
+                    Your career
+                    <span class="gradient-text">map.</span>
+                </h2>
+
+                <p>
+                    Based on your answers, here's where your
+                    potential could take you.
+                </p>
+
+            </div>
+
+
+            <div class="result-grid">
+
+                <!-- MAIN RESULT -->
+
+                <div class="result-main">
+
+                    <div class="result-label">
+                        YOUR STRONGEST AREA
+                    </div>
+
+                    <h3 id="resultArea">
+                        Creative Technology
+                    </h3>
+
+                    <p id="resultDescription">
+                        Your profile shows a strong combination
+                        of creativity, technology and problem-solving.
+                    </p>
+
+                    <div class="match-score">
+
+                        <div class="score-circle">
+
+                            <div>
+                                <strong id="matchScore">
+                                    87
+                                </strong>
+                                <span>%</span>
+                            </div>
+
+                        </div>
+
+                        <div>
+                            <strong>Career Match</strong>
+                            <p>
+                                Excellent alignment with your interests
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CAREER CARDS -->
+
+                <div class="career-recommendations">
+
+                    <div class="result-label">
+                        SUGGESTED CAREERS
+                    </div>
+
+                    <div id="careerList"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SKILL ROADMAP -->
+
+            <div class="roadmap">
+
+                <div class="roadmap-heading">
+
+                    <div>
+                        <span class="section-number">
+                            YOUR LEARNING PATH
+                        </span>
+
+                        <h3>
+                            Build your
+                            <span class="gradient-text">
+                                skills.
+                            </span>
+                        </h3>
+                    </div>
+
+                    <span class="roadmap-badge">
+                        Beginner → Job Ready
+                    </span>
+
+                </div>
+
+
+                <div class="skill-road" id="skillRoad"></div>
+
+            </div>
+
+
+            <!-- RETAKE -->
+
+            <div class="result-actions">
+
+                <button class="primary-button" onclick="restartQuiz()">
+                    Take Assessment Again ↻
+                </button>
+
+                <button class="secondary-button" onclick="window.print()">
+                    Save Career Map
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+
+                <span class="section-number">
+                    03 / HOW IT WORKS
+                </span>
+
+                <h2>
+                    A smarter way to
+                    <span class="gradient-text">
+                        explore your future.
+                    </span>
+                </h2>
+
+            </div>
+
+
+            <div class="steps">
+
+                <div class="step-card">
+
+                    <div class="step-number">
+                        01
+                    </div>
+
+                    <div class="step-icon">
+                        🧠
+                    </div>
+
+                    <h3>
+                        Know Yourself
+                    </h3>
+
+                    <p>
+                        Tell us what you enjoy, how you think
+                        and what kind of environment motivates you.
+                    </p>
+
+                </div>
+
+
+                <div class="step-card">
+
+                    <div class="step-number">
+                        02
+                    </div>
+
+                    <div class="step-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        Find Your Signal
+                    </h3>
+
+                    <p>
+                        Our recommendation engine analyzes your
+                        answers to identify your strongest career areas.
+                    </p>
+
+                </div>
+
+
+                <div class="step-card">
+
+                    <div class="step-number">
+                        03
+                    </div>
+
+                    <div class="step-icon">
+                        🚀
+                    </div>
+
+                    <h3>
+                        Build Your Path
+                    </h3>
+
+                    <p>
+                        Get career suggestions and a practical
+                        skill roadmap to start moving forward.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            ✦ Career<span class="gradient-text">X</span>
+        </div>
+
+        <p>
+            Explore your potential. Build your future.
+        </p>
+
+        <span>
+            © 2026 CareerX
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
